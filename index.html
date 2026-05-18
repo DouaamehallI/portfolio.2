@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Douaa — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,600;12..96,800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Onest:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="spotlight" class="spotlight"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-wrap">
+      <span class="nav-logo">
+        <span class="mono dim">~/</span>douaa
+      </span>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="#about">about</a></li>
+          <li><a href="#skills">skills</a></li>
+          <li><a href="#projects">projects</a></li>
+          <li><a href="#contact">contact</a></li>
+        </ul>
+        <button class="theme-btn" id="themeToggle" aria-label="toggle theme">
+          <span class="theme-icon" id="themeIcon">◐</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-wrap">
+
+      <div class="hero-left">
+        <div class="badge-row">
+          <div class="live-badge">
+            <span class="live-dot"></span>
+            <span>open to work</span>
+          </div>
+          <div class="year-badge mono">class of '26</div>
+        </div>
+
+        <h1 class="hero-title">
+          hi, i'm douaa<span class="accent-dot">.</span>
+        </h1>
+
+        <p class="hero-role mono">
+          <span class="dim">//</span> web dev + designer<br />
+          <span class="dim">//</span> based in Algeria 🇩🇿
+        </p>
+
+        <p class="hero-bio">
+          I'm a CS student who got into web dev because I wanted my projects to 
+          <em>actually look good</em>. Now I can't stop. I build things from scratch — 
+          no Wix, no templates, just code and too much caffeine.
+        </p>
+
+        <div class="cta-row">
+          <a href="#projects" class="btn-main">see what i made →</a>
+          <a href="#contact" class="btn-ghost">say hi</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="profile-blob">
+          <img
+            src="C:\Users\EliteBook\Downloads\portfolio 2\images\Gemini_Generated_Image_lwbfdolwbfdolwbf.png"
+            alt="Douaa"
+            class="profile-img"
+          />
+          <!-- sticky note -->
+          <div class="sticky-note">
+            currently building<br/>
+            <strong>this portfolio ✦</strong>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- floating pills -->
+    <div class="hero-pills">
+      <span class="pill">HTML / CSS</span>
+      <span class="pill pill-lit">JavaScript</span>
+      <span class="pill">SQL 🗄️</span>
+      <span class="pill">UI / UX</span>
+      <span class="pill pill-lit">Figma</span>
+      <span class="pill">Git</span>
+      <span class="pill">responsive design</span>
+    </div>
+  </section>
+
+  <!-- NOW STRIP -->
+  <div class="now-strip">
+    <div class="now-inner">
+      <span class="mono dim">currently →</span>
+      <span>📚 studying Computer Science</span>
+      <span class="divider">·</span>
+      <span>🛠 building side projects</span>
+      <span class="divider">·</span>
+      <span>☕ probably writing SQL queries</span>
+      <span class="divider">·</span>
+      <span>🎧 listening to lo-fi while debugging</span>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="section-wrap">
+      <div class="section-kicker reveal">
+        <span class="mono">01.</span> what I know
+      </div>
+      <h2 class="section-title reveal">Skills &amp; Stack</h2>
+      <p class="section-sub reveal">
+        stuff i actually use, not just things i put on my resume to look cool.
+      </p>
+
+      <div class="bento reveal-group">
+
+        <!-- big: dev -->
+        <div class="bcard bcard-big">
+          <div class="bcard-icon">⌨️</div>
+          <h3>Website Development</h3>
+          <p>Building sites end-to-end. Custom code only — I find page builders physically painful to look at.</p>
+          <div class="tag-row">
+            <span class="stag">HTML</span>
+            <span class="stag">CSS</span>
+            <span class="stag">JavaScript</span>
+            <span class="stag">Responsive</span>
+          </div>
+        </div>
+
+        <!-- ui/ux -->
+        <div class="bcard">
+          <div class="bcard-icon">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Making things look good <em>and</em> actually work. Figma is basically my second home.</p>
+          <div class="tag-row">
+            <span class="stag">Figma</span>
+            <span class="stag">Prototyping</span>
+          </div>
+        </div>
+
+        <!-- SQL — highlighted -->
+        <div class="bcard bcard-accent">
+          <div class="bcard-icon">🗄️</div>
+          <h3>SQL &amp; Databases</h3>
+          <p>I can write a JOIN without Googling. That's the flex.</p>
+          <div class="tag-row">
+            <span class="stag stag-inv">SQL</span>
+            <span class="stag stag-inv">MySQL</span>
+          </div>
+        </div>
+
+        <!-- JS -->
+        <div class="bcard">
+          <div class="bcard-top-right mono">JS</div>
+          <div class="bcard-icon" style="display:none"></div>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation, fetch, async/await. Vanilla first, framework when needed.</p>
+        </div>
+
+        <!-- content -->
+        <div class="bcard">
+          <div class="bcard-icon">✍️</div>
+          <h3>Content Creation</h3>
+          <p>Writing copy, managing communities, making people want to stick around.</p>
+        </div>
+
+        <!-- tools — big -->
+        <div class="bcard bcard-big">
+          <div class="bcard-icon">🔧</div>
+          <h3>Dev Tools</h3>
+          <p>Git so I don't lose my work at 2am. VS Code with too many extensions. DevTools to fix what CSS breaks.</p>
+          <div class="tag-row">
+            <span class="stag">Git</span>
+            <span class="stag">GitHub</span>
+            <span class="stag">VS Code</span>
+            <span class="stag">DevTools</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="section-wrap">
+      <div class="section-kicker reveal">
+        <span class="mono">02.</span> things i built
+      </div>
+      <h2 class="section-title reveal">Projects</h2>
+      <p class="section-sub reveal">
+        real stuff i actually shipped. not homework assignments (well, mostly).
+      </p>
+
+      <div class="proj-grid reveal-group">
+
+        <div class="proj-card">
+          <div class="proj-meta">
+            <span class="proj-num mono">001</span>
+            <div class="proj-links">
+              <a href="#" class="plink">↗ live</a>
+              <a href="#" class="plink">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                code
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-title">This Portfolio</h3>
+          <p class="proj-desc">
+            Built this instead of studying. Worth it. Zero templates — pure HTML, CSS 
+            and JavaScript. Obsessed over the spacing for longer than I'd like to admit.
+          </p>
+          <div class="stack-row">
+            <span class="ktag">HTML</span>
+            <span class="ktag">CSS</span>
+            <span class="ktag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-meta">
+            <span class="proj-num mono">002</span>
+            <div class="proj-links">
+              <a href="#" class="plink">↗ live</a>
+              <a href="#" class="plink">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                code
+              </a>
+            </div>
+          </div>
+          <h3 class="proj-title">Add Your Project Here</h3>
+          <p class="proj-desc">
+            Replace this with something real you built. What problem did it solve? 
+            How'd it go? Keep it honest — recruiters love when it doesn't sound like a press release.
+          </p>
+          <div class="stack-row">
+            <span class="ktag">HTML</span>
+            <span class="ktag">CSS</span>
+            <span class="ktag">SQL</span>
+            <span class="ktag">JavaScript</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- wip callout -->
+      <div class="wip-box reveal">
+        <span class="mono dim">// TODO:</span>
+        more projects coming soon — currently building them 🚧
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer class="contact" id="contact">
+    <div class="section-wrap">
+      <div class="contact-inner reveal">
+        <div class="section-kicker">
+          <span class="mono">03.</span> get in touch
+        </div>
+        <h2 class="contact-title">
+          let's work on<br />
+          something<span class="accent"> cool.</span>
+        </h2>
+        <p class="contact-sub">
+          I'm a student but I take my work seriously. If you have a project, 
+          an opportunity, or just want to talk code — I'm here.
+        </p>
+        <a href="mailto:douaamehalli03@gmail.com" class="email-cta">
+          douaamehalli03@gmail.com ↗
+        </a>
+
+        <div class="socials">
+          <a href="https://www.instagram.com/douaamehall" target="_blank" rel="noopener" class="soc-link">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg>
+            Instagram
+          </a>
+          <a href="https://www.linkedin.com/in/mehalli-douaa-19403933a" target="_blank" rel="noopener" class="soc-link">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7H10v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="mailto:douaamehalli03@gmail.com" class="soc-link">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email
+          </a>
+        </div>
+
+        <div class="footer-line">
+          <span class="mono dim">built by douaa · 2025</span>
+          <span class="mono dim">algeria 🇩🇿</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
